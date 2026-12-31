@@ -1,12 +1,57 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Oltso Android privacy policy</title><style>body{font:17px/1.6 system-ui;color:#201f1b;background:#f7f6f0;max-width:700px;padding:5vh 6vw;margin:auto}h1,h2{line-height:1.12;letter-spacing:-.04em}h1{font-size:clamp(35px,7vw,60px)}h2{font-size:24px;margin-top:1.6em}a{color:#903518;overflow-wrap:anywhere}header{border-bottom:2px solid;padding-bottom:22px}small{color:#5a5851}</style>
-<header><strong>Oltso / Android</strong><h1>Privacy policy</h1><small>Effective 31 December 2026 · me.avalonso.oltso</small></header>
-<p>This policy covers the Oltso Android app. Oltso runs locally. We do not receive, sell or share your files, photos, scans, text, signatures or results. The app has no accounts, advertisements, analytics or Internet permission.</p>
-<h2>Files, scans and text</h2>
-<p>Oltso reads files you choose in Android’s picker, content you share into the app and text you enter or paste. It uses this information for the tools you select. OCR uses an English model packaged with the app. A drawn signature is added to your exported document as an image.</p>
-<p>When you choose Take photo, Android opens a camera app. Oltso gives it temporary access to a file in private app storage. Oltso removes these temporary files when the activity is destroyed. If the process is interrupted, files older than one hour are cleaned up at the next launch. You can clear app storage to remove them sooner.</p>
-<h2>What stays on your device</h2>
-<p>Settings, favorites and any photo limits you save are kept locally. Recent tool IDs stay in memory until the app reloads. You can clear preferences in the app or clear app data in Android settings. Removing the app also removes its private data.</p>
-<p>Exports remain where you save them. Delete these copies using your chosen file manager or storage service. Other apps and services you choose, including camera, clipboard, keyboard and cloud file providers, may handle data under their own policies. Google Play and Android may handle installation and diagnostic information independently.</p>
-<h2>Contact</h2>
-<p>Send privacy or deletion requests to <a href="mailto:support.sudopil@gmail.com">support.sudopil@gmail.com</a>. If you email us, we use the address and contents to answer your request. Avoid attaching private documents. We retain support correspondence only as needed to resolve the issue or meet legal obligations.</p>
-<p>This page may be updated when the app changes. Its host may process technical request data when you visit the page.</p></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="How Sudopil’s Oltso Android app handles files, scans, preferences, exports and support requests.">
+<title>Oltso for Android · Privacy policy · Sudopil</title>
+<style>
+:root{color-scheme:light dark;--paper:#fbfaf5;--ink:#202420;--muted:#51564e;--line:#d9d9ce;--accent:#934421}
+@media(prefers-color-scheme:dark){:root{--paper:#171a18;--ink:#f4f3eb;--muted:#bbbfb4;--line:#434741;--accent:#ffb58d}}
+body{margin:auto;padding:0 6vw 8vh;max-width:720px;background:var(--paper);color:var(--ink);font:17px/1.65 system-ui,sans-serif}
+header,footer{display:flex;align-items:baseline;justify-content:space-between;gap:1em;flex-wrap:wrap;padding:24px 0;border-bottom:1px solid var(--line)}
+header b{font-size:26px;letter-spacing:-.06em}
+small,footer{font-size:14px;color:var(--muted)}
+h1,h2{line-height:1.12;letter-spacing:-.04em;text-wrap:balance}
+h1{font-size:clamp(42px,8vw,70px);margin:1em 0 .25em}
+h2{font-size:clamp(22px,4vw,27px);margin:1.65em 0 .55em}
+p{margin:.75em 0}a{color:var(--accent);overflow-wrap:anywhere;text-underline-offset:.2em}
+main>p:first-child{font-size:1.2em;line-height:1.55;margin:1.5em 0;padding-left:1em;border-left:3px solid var(--accent)}
+footer{margin-top:3em;border-top:1px solid var(--line);border-bottom:0}
+</style>
+</head>
+<body>
+<header><b>Oltso</b><span>Android app by Sudopil</span></header>
+<h1>Privacy policy</h1>
+<small>Effective 31 December 2026 · Android 1.0 · me.avalonso.oltso</small>
+<main>
+<p>I’m Sudopil, the developer of Oltso for Android. Your files are processed on your device. I don’t receive copies of your work, track which tools you use, or sell your data.</p>
+<h2>What this policy covers</h2>
+<p>This policy covers the Android app and messages you choose to send me for support. Oltso works without an account. The app has no Internet permission, advertising, tracking pixels, analytics or third-party crash reporting SDK. Its tools and English text recognition model are included in the installation.</p>
+<h2>Files and text you choose</h2>
+<p>Oltso reads files you select through the Android file picker or share to Oltso from another app. It can read names, sizes, formats, embedded metadata and file contents to suggest tools, check limits, show previews and create the output you request. It does not request broad access to your photo library or device storage.</p>
+<p>Text you type or paste, including passwords used by a tool, is processed locally. Oltso does not keep a searchable history of your documents or text. When you copy a result, Android’s clipboard takes over. Your keyboard and clipboard manager may keep their own history.</p>
+<h2>Scans, photographs and signatures</h2>
+<p>When you take a photo, Android opens a camera app. It receives temporary access to write the capture to a file in Oltso’s private cache. Oltso revokes that access when the camera returns. The camera app may also keep a copy under its own settings.</p>
+<p>Text recognition reads the image or PDF locally. Photo tools use the image you select for editing and sizing. Oltso does not identify people or build biometric profiles. A drawn signature becomes a visible image in the exported PDF. Anyone with the output can see that mark.</p>
+<h2>What stays on the device and for how long</h2>
+<p>Tool inputs, previews and results may remain in memory during your session. Recent tool names are held in memory until the app reloads. The app stores your preferences, favourites and any photo size limits you save in local app storage until you clear them or remove the app.</p>
+<p>Oltso tries to delete temporary camera files when its Android activity is destroyed. If Android interrupts the process, the next launch removes leftover captures older than one hour. This cleanup runs at launch, so an interrupted capture can remain longer if you do not reopen the app.</p>
+<h2>Saving and sharing results</h2>
+<p>You choose where to save an export. A file may contain personal details or original metadata. Check the result before sharing it. A cloud drive or another provider you select may transfer files over the Internet even though Oltso itself works offline. That provider’s own privacy and retention rules apply.</p>
+<p>The home screen widget and shortcuts open specific tools. They do not display document contents. Android, Google Play and your device manufacturer may separately process installation, usage or diagnostic information according to their settings and policies.</p>
+<h2>How to clear your data</h2>
+<p>In Oltso, open Preferences and tap “Clear saved settings and favorites” to reset local choices and the recent tools list. To remove private app data and cached captures, open Android Settings, select Apps, Oltso, then Storage and clear app data, or uninstall Oltso. Menu names vary by device.</p>
+<p>Exports and originals remain where you saved them. Delete them separately in your file manager, gallery or cloud account, including any bin or backups. Clear your clipboard and keyboard history separately if needed. I cannot remotely access, recover or delete files on your device.</p>
+<h2>Children’s privacy</h2>
+<p>Oltso does not ask for a birth date or collect personal details from children through the app. A parent or guardian who believes a child has sent personal information by email can contact me to request deletion. Please avoid sending identity documents, private photos or school records.</p>
+<h2>Support and privacy requests</h2>
+<p>Email Sudopil at <a href="mailto:support.sudopil@gmail.com">support.sudopil@gmail.com</a> for questions, corrections or deletion of support correspondence. Describe the issue without attaching sensitive files, passwords or signatures.</p>
+<p>If you contact me, I receive your email address, message and any attachments through my email provider. I use them to respond and troubleshoot. I keep correspondence only as long as needed to resolve the request or meet legal obligations. I do not sell it or use it for advertising.</p>
+<h2>This page and future changes</h2>
+<p>Opening the public policy in a browser sends a normal web request to the hosting provider, which may log your IP address and browser information. This page uses no analytics scripts or embedded advertising. The copy inside Oltso is available offline.</p>
+<p>If Oltso’s data practices change, I will update this policy and the effective date here. Check this page when installing a new version.</p>
+</main>
+<footer>© 2026 Sudopil <a href="mailto:support.sudopil@gmail.com">Contact Sudopil</a></footer>
+</body>
+</html>
